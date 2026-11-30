@@ -1,4 +1,4 @@
-[Nishat_Profile_README_Updated.md](https://github.com/user-attachments/files/35642243/Nishat_Profile_README_Updated.md)
+
 # Nishat Yasmin Anika
 
 **Electronics & Communication Engineering Graduate · Optical Wireless Communications · Optical Access Networks · Non-Terrestrial Networks**  
